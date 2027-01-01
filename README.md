@@ -1,4 +1,4 @@
-cd D:\swynex-task-03
+
 @'
 # Swynex AI Internship — Task 03: Evaluate Grounded Responses
 
