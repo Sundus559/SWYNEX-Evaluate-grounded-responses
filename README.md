@@ -1,5 +1,3 @@
-
-@'
 # Swynex AI Internship — Task 03: Evaluate Grounded Responses
 
 ## Overview
