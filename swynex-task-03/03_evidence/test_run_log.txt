@@ -1,0 +1,11 @@
+Swynex AI Internship - Task 03 Validation Run Log
+Practice records: 24
+Practice Action Accuracy: 24/24 (100.00%)
+Practice Grounded Score: 24/24 (100.00%)
+Synthetic Held-Out Cases: 3
+Combined Action Accuracy: 27/27 (100.00%)
+Combined Grounded Score: 26/27 (96.30%)
+T01 Normal input: PASS
+T02 Missing or empty input: PASS
+T03 Constraint violation: PASS
+Failures: 0
